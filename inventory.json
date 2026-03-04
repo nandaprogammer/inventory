@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1772420325,
+        "nama": "Router Asus",
+        "foto": "https://media.wired.com/photos/67b789076813fc3f11f2ff37/master/w_1600%2Cc_limit/Asus-RT-BE58U-Wi-Fi-Router-(front)-Reviewer-Photo-SOURCE-Simon-Hill.jpg",
+        "kategori": "networking"
+    },
+    {
+        "id": 1772422863,
+        "nama": "Asus Full Spek",
+        "foto": "https://masyarakatpintar.home.blog/wp-content/uploads/2019/11/16cae-93949-seperangkat-gambar-komputer.jpg",
+        "kategori": "Komputer"
+    },
+    {
+        "id": 1772423677,
+        "nama": "Lenovo Jaringan 5G",
+        "foto": "https://img.freepik.com/free-photo/laptop-with-sun-background_1232-429.jpg?semt=ais_user_personalization&w=740&q=80",
+        "kategori": "Laptop"
+    },
+    {
+        "id": 1772424735,
+        "nama": "Rog",
+        "foto": "https://thumbs.dreamstime.com/b/desktop-computer-2240018.jpg",
+        "kategori": "PC"
+    },
+    {
+        "id": 1772496241,
+        "nama": "Asus",
+        "foto": "https://image.made-in-china.com/202f0j00SfNkgcWohaqz/27-Inch-1920X1080-PC-LCD-Curved-Gaming-Monitor-for-Desktop-Computer-144Hz-1ms-Gaming-Displays.jpg",
+        "kategori": "Komputer"
+    },
+    {
+        "id": 1772496378,
+        "nama": "TUF",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Gaming_pc.jpg/1280px-Gaming_pc.jpg",
+        "kategori": "PC"
+    },
+    {
+        "id": 1772590797,
+        "nama": "MSI",
+        "foto": "https://s3.ap-southeast-3.amazonaws.com/hartono-mh1/images/detailed/380/9S7-15K211-009-_r50o-kw.jpg",
+        "kategori": "Laptop"
+    },
+    {
+        "id": 1772590841,
+        "nama": "Router Wifi Indihome",
+        "foto": "https://cdn.pixabay.com/photo/2017/04/04/17/22/netgear-2202273_1280.jpg",
+        "kategori": "networking"
+    }
+]
